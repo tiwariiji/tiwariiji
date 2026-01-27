@@ -1,130 +1,66 @@
-💫 About Me
+# 💫 About Me:
+🛠️ I’m currently working on  
+– **PhD Admission Portal (DSEU)**  
+→ A complete admission management system for Delhi Skill and Entrepreneurship University  
+→ Student registration, authentication & dynamic application forms  
+→ Academic records management & admin dashboards  
+→ Real institutional workflow (not just a demo project)  
 
-I’m a Full-Stack Developer focused on building real-world, production-ready systems rather than just demo projects.
-My work revolves around solving practical problems through clean architecture, scalable backend systems, and user-focused frontend experiences.
+– **Jewelson – Full Stack E-commerce Platform**  
+→ Real-world E-commerce system with production-level architecture  
+→ Product catalog with variants & images  
+→ Cart, checkout & order management  
+→ User authentication & role-based access  
+→ Inventory & stock handling  
 
-I enjoy designing applications that can actually be deployed and used by real users — from academic institutions to business platforms.
+📦 Projects I’ve built  
+– **Inventory Management System (DSEU)**  
+→ Stock tracking, item & category management  
+→ Vendor handling & availability system  
+→ Scalable database structure with real business logic  
 
-🛠️ Currently Working On
-🔹 PhD Admission Portal – Delhi Skill and Entrepreneurship University (DSEU)
+– **PhD Admission Portal (DSEU)**  
+→ Student onboarding & application lifecycle  
+→ Academic data handling  
+→ Admin workflows & dashboards  
+→ Secure data storage  
 
-A complete admission management system for handling real institutional workflows:
+– Multiple frontend & backend projects  
+→ Clean UI, proper API integration & real user flow  
+→ Focus on system design, not just CRUD demos  
 
-Student registration & authentication
+🤝 I’m looking to collaborate on  
+– Production-ready web applications  
+– College / institutional systems (ERP, inventory, dashboards)  
+– Startup-oriented or problem-solving tech ideas  
 
-Dynamic application forms
+🆘 I’m looking for help with  
+– Scaling real projects (performance, security, architecture)  
+– Advanced backend & database optimization  
+– System design for large applications  
+– Deployment strategies (cloud & production)  
 
-Academic record management
+🌱 I’m currently learning  
+– Advanced NestJS & backend architecture  
+– Advanced React & frontend architecture  
+– Authentication systems (JWT, roles, permissions)  
+– Database design & optimization  
+– Automation using Python  
 
-Admin dashboards for application review
+💬 Ask me about  
+– Building real-world academic & business projects  
+– Converting ideas into structured systems  
+– Frontend–backend integration  
+– Project planning for students  
+– Backend architecture & data flow  
 
-Structured data flow & validation
+⚡ Fun fact  
+I prefer building usable systems over fancy demos —  
+if it works in real life, that’s a win for me 🚀  
 
-This project is being built for real deployment, not just academic submission.
+Thought  
+Everything starts from scratch
 
-🔹 Jewelson – Full Stack E-commerce Platform
-
-A production-level E-commerce system with real business logic:
-
-Product catalog with variants & images
-
-Cart & checkout flow
-
-User authentication & roles
-
-Order management system
-
-Inventory & stock handling
-
-Scalable backend architecture
-
-📦 Major Projects
-Inventory Management System (DSEU)
-
-A real-world inventory system for institutional use:
-
-Stock tracking
-
-Category & item management
-
-Vendor handling
-
-Availability status
-
-Scalable database design
-
-PhD Admission Portal (DSEU)
-
-End-to-end academic admission system:
-
-Student onboarding
-
-Application lifecycle
-
-Academic data storage
-
-Admin workflows
-
-Secure data handling
-
-Other Projects
-
-Multiple frontend & backend applications
-
-Focus on clean UI, API integration & real user flow
-
-Projects built with proper structure, not just CRUD demos
-
-🤝 Open To Collaborate On
-
-Production-ready web applications
-
-College / institutional systems (ERP, Inventory, Dashboards)
-
-Startup-oriented problem-solving ideas
-
-Backend-heavy systems with real data flow
-
-🆘 Looking For Help With
-
-Scaling real projects (performance, security, architecture)
-
-Advanced backend & database optimization
-
-System design for large applications
-
-Deployment strategies (cloud, CI/CD, production setup)
-
-🌱 Currently Learning
-
-Advanced NestJS & Backend Architecture
-
-Advanced React & Frontend Architecture
-
-Authentication systems (JWT, roles, permissions)
-
-Database design & optimization
-
-Automation using Python
-
-💬 Ask Me About
-
-Building real-world academic & business projects
-
-Converting ideas into structured systems
-
-Frontend–backend integration
-
-Project planning for students
-
-Backend architecture & data flow
-
-⚡ Fun Fact
-
-I prefer usable systems over fancy demos —
-If it works in real life, that’s a win for me 🚀
-
-Everything starts from scratch.
 
 💻 Tech Stack
 
