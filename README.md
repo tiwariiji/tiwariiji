@@ -1,5 +1,144 @@
-# 💫 About Me:
-🛠️ I’m currently working on<br>– A full-stack E-commerce platform with real product listings, cart, authentication & order flow<br>– An Inventory Management System (real-world use case based) for handling stock, categories, vendors & availability<br>– Feature-rich academic & institutional projects designed for real deployment, not just demos<br><br>📦 Projects I’ve built<br>– Inventory Management System (DSEU)<br>→ Stock tracking, item management, scalable structure (real business logic)<br>– PhD Admission Portal (DSEU)<br>→ Admission registration , application form records, academic data handling & structured workflows<br>– Multiple frontend & backend projects focusing on clean UI, API integration & real user flow<br><br>🤝 I’m looking to collaborate on<br>– Production-ready web applications<br>– College / institutional systems (ERP, inventory, dashboards)<br>– Startup-oriented or problem-solving tech ideas<br><br>🆘 I’m looking for help with<br>– Scaling real projects (performance, security, architecture)<br>– Advanced backend & database optimization<br>– Deployment strategies for live environments<br><br>🌱 I’m currently learning<br>- Advanced Nest Js & backend architecture<br>– Advanced React & frontend architecture<br>– Backend systems (authentication, roles, data flow)<br>–Automation using python<br>💬 Ask me about<br>– Building real-world college & business projects<br>– Converting ideas into structured applications<br>– Frontend-backend integration<br>– Project planning & implementation for students<br><br>⚡ Fun fact<br>I prefer building usable systems over fancy demos — if it works in real life, that’s a win for me 🚀<br><br>Thought<br>Everything starts from scratch<br>
+💫 About Me
+
+I’m a Full-Stack Developer focused on building real-world, production-ready systems rather than just demo projects.
+My work revolves around solving practical problems through clean architecture, scalable backend systems, and user-focused frontend experiences.
+
+I enjoy designing applications that can actually be deployed and used by real users — from academic institutions to business platforms.
+
+🛠️ Currently Working On
+🔹 PhD Admission Portal – Delhi Skill and Entrepreneurship University (DSEU)
+
+A complete admission management system for handling real institutional workflows:
+
+Student registration & authentication
+
+Dynamic application forms
+
+Academic record management
+
+Admin dashboards for application review
+
+Structured data flow & validation
+
+This project is being built for real deployment, not just academic submission.
+
+🔹 Jewelson – Full Stack E-commerce Platform
+
+A production-level E-commerce system with real business logic:
+
+Product catalog with variants & images
+
+Cart & checkout flow
+
+User authentication & roles
+
+Order management system
+
+Inventory & stock handling
+
+Scalable backend architecture
+
+📦 Major Projects
+Inventory Management System (DSEU)
+
+A real-world inventory system for institutional use:
+
+Stock tracking
+
+Category & item management
+
+Vendor handling
+
+Availability status
+
+Scalable database design
+
+PhD Admission Portal (DSEU)
+
+End-to-end academic admission system:
+
+Student onboarding
+
+Application lifecycle
+
+Academic data storage
+
+Admin workflows
+
+Secure data handling
+
+Other Projects
+
+Multiple frontend & backend applications
+
+Focus on clean UI, API integration & real user flow
+
+Projects built with proper structure, not just CRUD demos
+
+🤝 Open To Collaborate On
+
+Production-ready web applications
+
+College / institutional systems (ERP, Inventory, Dashboards)
+
+Startup-oriented problem-solving ideas
+
+Backend-heavy systems with real data flow
+
+🆘 Looking For Help With
+
+Scaling real projects (performance, security, architecture)
+
+Advanced backend & database optimization
+
+System design for large applications
+
+Deployment strategies (cloud, CI/CD, production setup)
+
+🌱 Currently Learning
+
+Advanced NestJS & Backend Architecture
+
+Advanced React & Frontend Architecture
+
+Authentication systems (JWT, roles, permissions)
+
+Database design & optimization
+
+Automation using Python
+
+💬 Ask Me About
+
+Building real-world academic & business projects
+
+Converting ideas into structured systems
+
+Frontend–backend integration
+
+Project planning for students
+
+Backend architecture & data flow
+
+⚡ Fun Fact
+
+I prefer usable systems over fancy demos —
+If it works in real life, that’s a win for me 🚀
+
+Everything starts from scratch.
+
+💻 Tech Stack
+
+Frontend:
+React, React Router, React Query, Redux, Context API, TailwindCSS, Vite
+
+Backend:
+NestJS, FastAPI, Python, JWT Authentication
+
+Database:
+PostgreSQL, MongoDB
+
+Tools & Dev:
+NPM, Git, Vercel
 
 
 ## 🌐 Socials:
