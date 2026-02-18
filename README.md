@@ -1,29 +1,10 @@
-# 💫 About Me:
-🛠️ I’m currently working on  
-– **PhD Admission Portal (DSEU)**  
-→ A complete admission management system for Delhi Skill and Entrepreneurship University  
-→ Student registration, authentication & dynamic application forms  
-→ Academic records management & admin dashboards  
-→ Real institutional workflow (not just a demo project)  
-
-– **Jewelson – Full Stack E-commerce Platform**  
-→ Real-world E-commerce system with production-level architecture  
-→ Product catalog with variants & images  
-→ Cart, checkout & order management  
-→ User authentication & role-based access  
-→ Inventory & stock handling  
+# 💫 About Me: 
 
 📦 Projects I’ve built  
 – **Inventory Management System (DSEU)**  
 → Stock tracking, item & category management  
 → Vendor handling & availability system  
 → Scalable database structure with real business logic  
-
-– **PhD Admission Portal (DSEU)**  
-→ Student onboarding & application lifecycle  
-→ Academic data handling  
-→ Admin workflows & dashboards  
-→ Secure data storage  
 
 – Multiple frontend & backend projects  
 → Clean UI, proper API integration & real user flow  
